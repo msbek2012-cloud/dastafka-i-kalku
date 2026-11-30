@@ -1,0 +1,10 @@
+a=int(input("birinchi sonni yozing va enterni boshing"))
+b=int(input("ikkinchi sonni yozing va enterni boshing"))
+
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+print(a//b)
+print(a%b)
+print(a**b)
